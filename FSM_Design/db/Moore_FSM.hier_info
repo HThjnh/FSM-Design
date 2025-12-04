@@ -1,0 +1,9 @@
+|Moore_FSM
+Y <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst6.CLK
+CLK => inst5.CLK
+X => inst5.DATAIN
+X => inst3.IN1
+X => inst1.IN0
+
+
